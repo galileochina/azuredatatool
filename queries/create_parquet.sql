@@ -1,7 +1,7 @@
   COPY (
            SELECT *
            FROM read_csv(
-             './input/test.csv',
+             './input/input.csv',
              delim = ',',
              quote = '"',
              header = true,
