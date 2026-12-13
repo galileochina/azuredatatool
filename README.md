@@ -1,18 +1,23 @@
-### Update and Commit `README.md`
+# azuredatatool
 
-1. **Write the updated `README.md`**:
+A lightweight command-line tool that processes Azure CSV datasets and generates a summary bill of materials (BOM) at `output/output_summary_bom.csv`.
+
+## Usage
+
+1. Place your source dataset at `input/input.csv`.
+2. Make sure the script is executable (first time only):
    ```bash
-   cat << 'EOF' > README.md
-   # azuredatatool
+   chmod +x handledata.sh
 
-   A utility for processing Azure CSV datasets and generating a summary bill of materials (BOM).
+./handledata.sh
 
-   ## Usage
+Retrieve the generated output at output/output_summary_bom.csv
 
-   1. Place your input CSV file at `input/input.csv`.
-   2. Run the processing script:
-      ```bash
-      ./handledata.sh
-      ```
-   3. Find the generated summary output at `output_summary_bom.csv`.
-   EOF
+
+azuredatatool/
+├── input/
+│   └── input.csv                  # Source Azure dataset (ignored by Git)
+├── output/
+│   └── output_summary_bom.csv     # Generated BOM summary output
+├── handledata.sh                  # Data processing script
+└── README.md
