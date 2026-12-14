@@ -1,6 +1,6 @@
 # azuredatatool
 
-A lightweight command-line tool that processes Azure CSV datasets and generates a summary bill of materials (BOM) at `output/output_summary_bom.csv`.
+A lightweight command-line tool that processes Azure CSV datasets and generates a summary at `output/output_summary_bom.csv`.
 
 ## Usage
 
