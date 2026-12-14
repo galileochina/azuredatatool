@@ -8,12 +8,16 @@ A lightweight command-line tool that processes Azure CSV datasets and generates 
 2. Make sure the script is executable (first time only):
    ```bash
    chmod +x handledata.sh
+   ```
+3. Run the processing script from the repository root:
+   ```bash
+   ./handledata.sh
+   ```
+4. Retrieve the generated output at `output/output_summary_bom.csv`.
 
-./handledata.sh
+## Project Structure
 
-Retrieve the generated output at output/output_summary_bom.csv
-
-
+```text
 azuredatatool/
 ├── input/
 │   └── input.csv                  # Source Azure dataset (ignored by Git)
@@ -21,3 +25,4 @@ azuredatatool/
 │   └── output_summary_bom.csv     # Generated BOM summary output
 ├── handledata.sh                  # Data processing script
 └── README.md
+```
