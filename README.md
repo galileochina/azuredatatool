@@ -23,6 +23,7 @@ azuredatatool/
 │   └── input.csv                  # Source Azure dataset (ignored by Git)
 ├── output/
 │   └── output_summary_bom.csv     # Generated BOM summary output in UTF-8
+│   └── input.parquet              # Generated parquet file with input.csv 
 ├── queries/
 │   └── create_parquet.sql         # duckdb command to generate a parquet 
 │   └── export_summary.sql         # duckdb command to generate a summerize output 
